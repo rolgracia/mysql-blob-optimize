@@ -1,0 +1,13 @@
+{
+  "host": "127.0.0.1",
+  "port": 3306,
+  "user": "app",
+  "database": "visitors",
+  "table": "visitor",
+  "column": "photo",
+  "pk": "visitor_id",
+  "max_dim": 64,
+  "mode": "fit",
+  "format": "keep",
+  "quality": 85
+}
